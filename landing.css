@@ -965,3 +965,27 @@ footer { padding-bottom: 84px; }
 }
 #pedido-resumo[hidden] { display: none; }
 @media (max-width: 520px) { .kit-faixa { flex-direction: column; align-items: flex-start; } .kit-faixa img { width: 100%; height: 140px; } }
+
+/* ============================================================
+   Modo certificação + carro-chefe + página Agro — dez/2026
+   ============================================================ */
+.carro-chefe {
+  display: grid; grid-template-columns: 1.1fr 1fr; gap: 26px; align-items: center;
+  margin-top: 24px; padding: 20px; background: var(--cartao); border-radius: var(--raio);
+  box-shadow: var(--sombra); text-align: left;
+}
+.carro-chefe img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 12px; display: block; }
+.carro-chefe h3 { margin: 0 0 10px; font-size: 1.3rem; }
+.carro-chefe .opcao-desc { margin-top: 12px; }
+@media (max-width: 720px) { .carro-chefe { grid-template-columns: 1fr; } }
+
+.agro-pagina { max-width: 980px; margin: 0 auto; padding: 16px 16px 48px; }
+.agro-topo { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 6px 0 18px; }
+.agro-topo img { height: 32px; width: auto; display: block; }
+.agro-voltar { font-weight: 700; font-size: .92rem; color: var(--ink); }
+.agro-pagina .agro { margin-top: 0; }
+.agro-pagina .agro h1 { font-family: "Sora", sans-serif; color: #fff; font-size: clamp(1.5rem, 5vw, 2.2rem); line-height: 1.2; margin: 6px 0 10px; }
+.agro-nota { margin: 18px 0 0; font-size: .92rem; color: #cfe6ea; }
+.agro-lista { margin-top: 36px; text-align: center; }
+.agro-lista .lead { margin: 0 auto 18px; max-width: 560px; }
+.agro-lista .form-card { max-width: 520px; margin: 0 auto; text-align: left; }

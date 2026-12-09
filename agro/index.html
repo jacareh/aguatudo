@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aguatudo Agro — liga a bomba na hora certa</title>
+  <meta name="description" content="Aguatudo Agro: gerenciador de irrigação que aciona a bomba d'água, com sensor de chuva no modelo Outdoor. Bivolt automático, programado por um botão. Em certificação na Anatel." />
+  <link rel="canonical" href="https://www.aguatudo.com.br/agro/" />
+  <meta property="og:title" content="Aguatudo Agro — liga a bomba na hora certa" />
+  <meta property="og:description" content="Gerenciador de irrigação para bomba d'água, com sensor de chuva. Desenvolvido em Jacarezinho (PR)." />
+  <meta property="og:image" content="https://www.aguatudo.com.br/modelo_agro_outdoor.jpg" />
+  <meta name="theme-color" content="#123742" />
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-27Q59PLKST"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-27Q59PLKST');
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="../favicon.png" />
+  <link rel="stylesheet" href="../landing.css" />
+</head>
+<body>
+<main class="agro-pagina">
+  <header class="agro-topo">
+    <a href="../"><img src="../logo_aguatudo.png" alt="Aguatudo" /></a>
+    <a class="agro-voltar" href="../">← Aguatudo para casa</a>
+  </header>
+
+  <section class="agro">
+    <p class="eyebrow">para o campo</p>
+    <h1>Aguatudo Agro: liga a bomba na hora certa.</h1>
+    <p class="lead">
+      No lugar da torneira, ele comanda a bomba d'água por meio de um contator,
+      escolhido conforme a potência da bomba. Mesmo botão, mesma programação e o
+      mesmo sensor de chuva do Aguatudo, desenvolvido em Jacarezinho (PR).
+    </p>
+    <div class="opcoes-grid">
+        <article class="opcao">
+          <img src="../modelo_agro_outdoor.jpg" alt="Aguatudo Agro Outdoor" loading="lazy" decoding="async" />
+          <h3>Aguatudo Agro Outdoor</h3>
+          <p class="opcao-desc">Com sensor de chuva. Para lavoura, pomar e horta a céu aberto.</p>
+          <ul class="inclui">
+            <li>Sente a chuva e poupa a rega e a energia da bomba</li>
+            <li>Aciona a bomba por um contator externo, vendido como acessório</li>
+            <li>Há um contator para cada potência de bomba: a gente indica o da sua</li>
+            <li>Bivolt automático</li>
+          </ul>
+        </article>
+        <article class="opcao">
+          <img src="../modelo_agro_estufa.jpg" alt="Aguatudo Agro Estufa" loading="lazy" decoding="async" />
+          <h3>Aguatudo Agro Estufa</h3>
+          <p class="opcao-desc">Sem sensor de chuva. Para estufa, viveiro e área coberta.</p>
+          <ul class="inclui">
+            <li>Aciona a bomba todo dia, no horário gravado</li>
+            <li>Aciona a bomba por um contator externo, vendido como acessório</li>
+            <li>Há um contator para cada potência de bomba: a gente indica o da sua</li>
+            <li>Bivolt automático</li>
+          </ul>
+        </article>
+    </div>
+    <p class="agro-nota">Os dois modelos nasceram das conversas com produtores na FICAFÉ 2026.</p>
+  </section>
+
+  <section class="lista agro-lista" id="lista">
+    <p class="eyebrow">seja avisado</p>
+    <h2>Em certificação na Anatel.</h2>
+    <p class="lead">Deixe seu WhatsApp e conte sobre a sua bomba e a área irrigada.
+    Avisamos assim que o Aguatudo Agro estiver liberado, já com o contator certo para o seu caso.</p>
+    <div class="form-card">
+        <form id="contact-form" action="https://formspree.io/f/xgvydwdb" method="POST" novalidate>
+          <input type="hidden" name="_subject" value="Interesse Agro — Aguatudo" />
+          <input type="hidden" id="origem" name="origem" value="agro" />
+          <input type="hidden" id="whatsapp_e164" name="whatsapp_e164" value="" />
+          <!-- Armadilha anti-robô: invisível para pessoas. O Formspree descarta
+               silenciosamente qualquer envio em que este campo venha preenchido. -->
+          <div class="hp" aria-hidden="true">
+            <label for="_gotcha">Não preencha este campo</label>
+            <input type="text" id="_gotcha" name="_gotcha" tabindex="-1" autocomplete="off" />
+          </div>
+
+          <label for="whatsapp">WhatsApp</label>
+          <input type="tel" id="whatsapp" name="whatsapp" inputmode="numeric" autocomplete="tel"
+                 placeholder="(DD) 9XXXX-XXXX" required />
+
+          <label for="nome">Primeiro nome</label>
+          <input type="text" id="nome" name="nome" autocomplete="given-name" required />
+
+          <fieldset class="perfil">
+            <legend>Onde vai usar?</legend>
+            <label><input type="radio" name="perfil" value="Agro: lavoura, pomar ou horta" /><span>Lavoura, pomar ou horta</span></label>
+            <label><input type="radio" name="perfil" value="Agro: estufa ou viveiro" /><span>Estufa ou viveiro</span></label>
+            <label><input type="radio" name="perfil" value="Agro: representante ou revenda" /><span>Sou representante ou revenda</span></label>
+          </fieldset>
+
+          <label for="plantas">Conte sobre a sua irrigação <small>(opcional)</small></label>
+          <textarea id="plantas" name="plantas" rows="2" maxlength="500"
+                    placeholder="Ex.: bomba de 1 CV, 220 V, gotejamento em 2 mil m²"></textarea>
+
+          <label class="aceite" for="aceite">
+            <input type="checkbox" id="aceite" name="aceite_whatsapp" value="sim" required />
+            <span>Aceito receber mensagens do Aguatudo pelo WhatsApp sobre o lançamento do Aguatudo. Para sair, é só responder SAIR.</span>
+          </label>
+
+          <button type="submit" class="cta-btn">Quero ser avisado</button>
+          <p id="form-status" role="status"></p>
+        </form>
+
+        <!-- Estado final -->
+        <div id="passo3" hidden>
+          <div class="p2-ok">
+            <span class="p2-check">✓</span>
+            <div>
+              <strong>Cadastro feito!</strong>
+              <span>Assim que o Aguatudo estiver liberado, você fica sabendo pelo WhatsApp antes de todo mundo.</span>
+            </div>
+          </div>
+          <a class="cta-btn wa-confirma" data-wa="confirmar_reserva" target="_blank" rel="noopener"
+             href="https://wa.me/5519995309944?text=Oi!%20Me%20cadastrei%20no%20Aguatudo%20Agro.">Confirmar pelo WhatsApp</a>
+          <p class="wa-confirma-nota">Mande o “oi” e conte a potência da sua bomba. Uma foto da plaqueta ajuda.</p>
+        </div>
+    </div>
+  </section>
+</main>
+<script src="../reserva.js" defer></script>
+<script>
+document.querySelectorAll('[data-wa]').forEach(a => a.addEventListener('click', () => {
+  if (typeof gtag === 'function') gtag('event', 'whatsapp_click', { origem: a.dataset.wa });
+}));
+</script>
+</body>
+</html>
