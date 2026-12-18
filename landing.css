@@ -989,3 +989,14 @@ footer { padding-bottom: 84px; }
 .agro-lista { margin-top: 36px; text-align: center; }
 .agro-lista .lead { margin: 0 auto 18px; max-width: 560px; }
 .agro-lista .form-card { max-width: 520px; margin: 0 auto; text-align: left; }
+
+/* ============================================================
+   Perguntas frequentes — dez/2026
+   ============================================================ */
+.faq .wrap { max-width: 820px; }
+.faq details { background: var(--cartao); border-radius: 12px; box-shadow: var(--sombra); margin: 0 0 12px; padding: 0 20px; }
+.faq summary { cursor: pointer; list-style: none; font-weight: 700; padding: 16px 0; display: flex; justify-content: space-between; gap: 16px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--teal); font-size: 1.4rem; line-height: 1; }
+.faq details[open] summary::after { content: "−"; }
+.faq details p { margin: 0 0 16px; color: var(--ink-suave); }
