@@ -986,6 +986,7 @@ footer { padding-bottom: 84px; }
 .agro-pagina .agro { margin-top: 0; }
 .agro-pagina .agro h1 { font-family: "Sora", sans-serif; color: #fff; font-size: clamp(1.5rem, 5vw, 2.2rem); line-height: 1.2; margin: 6px 0 10px; }
 .agro-nota { margin: 18px 0 0; font-size: .92rem; color: #cfe6ea; }
+.agro-nota a { color: #fff; font-weight: 700; }
 .agro-lista { margin-top: 36px; text-align: center; }
 .agro-lista .lead { margin: 0 auto 18px; max-width: 560px; }
 .agro-lista .form-card { max-width: 520px; margin: 0 auto; text-align: left; }
