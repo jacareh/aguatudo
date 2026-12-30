@@ -1,6 +1,7 @@
 /* Aguatudo — formulário de interesse (página inicial e /gs1)
    WhatsApp + primeiro nome + perfil + consentimento. Um envio só, pelo Formspree.
-   Proteção contra robôs sem atrito: campo-armadilha oculto (_gotcha) e trava de tempo. */
+   Proteção contra robôs sem atrito: campo-armadilha oculto (_gotcha), trava de tempo
+   e a verificação invisível da Cloudflare (Turnstile), conferida no servidor da lista. */
 (function () {
   const form = document.getElementById('contact-form');
   if (!form) return;
@@ -43,6 +44,10 @@
   form.addEventListener('input', () => { if (tPrimeiroToque === null) tPrimeiroToque = Date.now(); });
 
   let enviando = false;
+  /* Cada verificação vale para um envio só: depois de um erro, pede outra */
+  function novaVerificacao() {
+    try { if (window.turnstile) window.turnstile.reset(); } catch (e) { /* segue */ }
+  }
   function aviso(txt, campo) {
     status.textContent = txt; status.style.color = '#c25400';
     if (campo) campo.focus();
@@ -62,6 +67,12 @@
     const agora = Date.now();
     if (agora - tCarga < 3000 || tPrimeiroToque === null || agora - tPrimeiroToque < 1500) {
       aviso('Aguarde um instante e tente novamente.'); return;
+    }
+
+    /* Turnstile: espera a verificação terminar (normalmente é instantânea e invisível) */
+    const tk = form.querySelector('[name="cf-turnstile-response"]');
+    if (window.turnstile && !(tk && tk.value)) {
+      aviso('Só um instante: estamos confirmando que você não é um robô. Tente de novo em alguns segundos.'); return;
     }
 
     if (telE164) telE164.value = '+55' + d;
@@ -85,10 +96,16 @@
         sucesso.hidden = false;
         sucesso.scrollIntoView({ behavior: 'smooth', block: 'center' });
       } else {
-        aviso('Houve um problema ao enviar. Tente novamente.'); enviando = false;
+        const r = await res.json().catch(() => ({}));
+        if (r.erro === 'verificacao') {
+          aviso('Não conseguimos confirmar que você não é um robô. Tente de novo ou chame no WhatsApp (19) 99530-9944.');
+        } else {
+          aviso('Houve um problema ao enviar. Tente novamente.');
+        }
+        novaVerificacao(); enviando = false;
       }
     } catch {
-      aviso('Erro de conexão. Verifique sua internet.'); enviando = false;
+      aviso('Erro de conexão. Verifique sua internet.'); novaVerificacao(); enviando = false;
     }
   });
 })();
