@@ -315,6 +315,8 @@
             <span>Aceito receber mensagens do Aguatudo pelo WhatsApp sobre o lançamento do Aguatudo. Para sair, é só responder SAIR.</span>
           </label>
 
+          <div class="cf-turnstile" data-sitekey="0x4AAAAAAHJu85CeG-B2fzCr" data-language="pt-br" data-appearance="interaction-only" data-size="flexible"></div>
+
           <button type="submit" class="cta-btn">Quero ser avisado</button>
           <p id="form-status" role="status"></p>
         </form>
@@ -619,6 +621,7 @@
   f.addEventListener('click', () => { if (typeof gtag === 'function') gtag('event', 'faixa_gs1_click'); });
 })();
 </script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 <script src="reserva.js" defer></script>
 <script>
 (function () {
